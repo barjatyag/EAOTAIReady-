@@ -1,0 +1,6 @@
+{
+  "name": "EAOT AI Platform",
+  "description": "AI-Powered Enterprise Architecture & Transformation Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

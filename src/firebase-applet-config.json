@@ -1,0 +1,9 @@
+{
+  "apiKey": "MOCK_FIREBASE_API_KEY_EAOT_SaaS",
+  "authDomain": "eaot-ai-mock.firebaseapp.com",
+  "projectId": "eaot-ai-mock",
+  "storageBucket": "eaot-ai-mock.appspot.com",
+  "messagingSenderId": "000000000000",
+  "appId": "1:000000000000:web:0000000000000000000000",
+  "firestoreDatabaseId": "(default)"
+}

@@ -1,0 +1,67 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "User profile with roles and preferences",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "email"]
+    },
+    "Assessment": {
+      "title": "Architecture Assessment",
+      "description": "SaaS Enterprise Architecture Assessment document generated using Google Gemini AI",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "industry": { "type": "string" },
+        "businessObjective": { "type": "string" },
+        "problems": { "type": "string" },
+        "existingTech": { "type": "string" },
+        "cloudStrategy": { "type": "string" },
+        "otItEnvironment": { "type": "string" },
+        "securityConcerns": { "type": "string" },
+        "transformationGoals": { "type": "string" },
+        "architectureFramework": { "type": "string" },
+        "desiredOutput": { "type": "string" },
+        "reportData": { "type": "object" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "userId", "industry", "reportData"]
+    },
+    "Inquiry": {
+      "title": "Contact Inquiry",
+      "description": "Submissions from landing page contact/support queries",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "email": { "type": "string" },
+        "company": { "type": "string" },
+        "message": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "name", "email", "message"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "User account configuration profile"
+    },
+    "/assessments/{assessmentId}": {
+      "schema": "Assessment",
+      "description": "Enterprise architecture reports and assessments"
+    },
+    "/inquiries/{inquiryId}": {
+      "schema": "Inquiry",
+      "description": "Contact submissions and lead information"
+    }
+  }
+}
